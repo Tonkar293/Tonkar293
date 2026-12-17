@@ -1,0 +1,51 @@
+<svg width="800" height="230" viewBox="0 0 800 230" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="neonBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#ff007f" />
+    </linearGradient>
+    <style>
+      .font { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 14px; }
+      .title { font-family: 'JetBrains Mono', monospace; font-size: 12px; fill: #8b949e; }
+      .prompt-user { fill: #00ff66; font-weight: bold; }
+      .prompt-cmd { fill: #ffffff; }
+      .key { fill: #00f2fe; font-weight: bold; }
+      .val { fill: #e6edf3; }
+      .highlight { fill: #ff007f; font-weight: bold; }
+      .cursor { animation: blink 1s step-end infinite; fill: #00ff66; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="796" height="226" rx="12" fill="#0d1117" stroke="url(#neonBorder)" stroke-width="2" />
+  <path d="M 3 14 Q 3 3 14 3 L 786 3 Q 797 3 797 14 L 797 36 L 3 36 Z" fill="#161b22" />
+  <line x1="3" y1="36" x2="797" y2="36" stroke="#30363d" stroke-width="1" />
+
+  <circle cx="24" cy="20" r="6" fill="#ff5f56" />
+  <circle cx="44" cy="20" r="6" fill="#ffbd2e" />
+  <circle cx="64" cy="20" r="6" fill="#27c93f" />
+  <text x="400" y="24" text-anchor="middle" class="title">tonkar293@github: ~/bio.sh</text>
+
+  <text x="24" y="68" class="font">
+    <tspan class="prompt-user">tonkar293@github</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#a855f7">~</tspan><tspan fill="#8b949e">$ </tspan><tspan class="prompt-cmd">./bio.sh</tspan>
+  </text>
+
+  <text x="24" y="102" class="font">
+    <tspan class="highlight">▸ </tspan><tspan class="key">ROLE     </tspan><tspan fill="#8b949e">:: </tspan><tspan class="val">Full-Stack Developer &amp; Hardware Hacker</tspan>
+  </text>
+  <text x="24" y="128" class="font">
+    <tspan class="highlight">▸ </tspan><tspan class="key">FOCUS    </tspan><tspan fill="#8b949e">:: </tspan><tspan class="val">Vue.js / Nuxt.js / Python / C++ / Arduino</tspan>
+  </text>
+  <text x="24" y="154" class="font">
+    <tspan class="highlight">▸ </tspan><tspan class="key">CURRENT  </tspan><tspan fill="#8b949e">:: </tspan><tspan class="val">Exploring IoT, embedded systems, and modern web tech</tspan>
+  </text>
+  <text x="24" y="180" class="font">
+    <tspan class="highlight">▸ </tspan><tspan class="key">STATUS   </tspan><tspan fill="#8b949e">:: </tspan><tspan class="val">16 Repos | 16 Stars | 56 Contributions</tspan>
+  </text>
+
+  <text x="24" y="210" class="font">
+    <tspan class="prompt-user">tonkar293@github</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#a855f7">~</tspan><tspan fill="#8b949e">$ </tspan>
+  </text>
+  <rect x="192" y="198" width="8" height="14" class="cursor" />
+</svg>
