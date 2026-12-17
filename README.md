@@ -15,7 +15,7 @@
 ▸ ROLE:    Full-Stack Developer &amp; Hardware Hacker
 ▸ FOCUS:   Vue.js / Nuxt.js / Python / C++ / Arduino
 ▸ CURRENT: Exploring IoT, embedded systems, and modern web tech
-▸ REPOS:   11 active repositories | 10 stars | 56 total contributions</code></pre>
+▸ REPOS:   16 active repositories | 16 stars | 56 total contributions</code></pre>
 
 <div align="center">
   <img src="./dist/neon-bar.svg" width="100%" alt="Animated Neon Bar" />
@@ -23,19 +23,17 @@
 
 <br/>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api?username=Tonkar293&show_icons=true&theme=cyberpunk&hide_border=false" width="100%" alt="GitHub Stats" />
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://github-profile-trophy.vercel.app/?username=Tonkar293&theme=cyberpunk&column=2&margin-w=10&margin-h=10&no-bg=true" width="100%" alt="GitHub Trophies" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Tonkar293&theme=radical&background=0D1117&border=00F2FE&ring=FF007F&fire=FF007F&currStreakNum=00F2FE&sideNums=FFFFFF&currStreakLabel=00F2FE&sideLabels=A9FEF7&dates=8B949E" width="85%" alt="GitHub Streak" />
+</div>
+
+<br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tonkar293&layout=compact&theme=cyberpunk&hide_border=false&hide=hack" width="100%" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/Total_Contributions-56-ff007f?style=for-the-badge&logo=github&logoColor=white" alt="Total Contributions" />
+  <img src="https://img.shields.io/badge/Longest_Streak-5_Days-00f2fe?style=for-the-badge&logo=target&logoColor=black" alt="Longest Streak" />
+  <img src="https://img.shields.io/badge/Repositories-16-00ff66?style=for-the-badge&logo=gnubash&logoColor=black" alt="Repos" />
+  <img src="https://img.shields.io/badge/Stars-16-f7df1e?style=for-the-badge&logo=starship&logoColor=black" alt="Stars" />
 </div>
 
 <br/>
