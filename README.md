@@ -10,12 +10,9 @@
 
 <br/>
 
-<pre><code>tonkar293@github:~$ cat bio.sh
-
-▸ ROLE:    Full-Stack Developer &amp; Hardware Hacker
-▸ FOCUS:   Vue.js / Nuxt.js / Python / C++ / Arduino
-▸ CURRENT: Exploring IoT, embedded systems, and modern web tech
-▸ REPOS:   16 active repositories | 16 stars | 56 total contributions</code></pre>
+<div align="center">
+  <img src="./dist/bio-terminal.svg" width="100%" alt="Bio Terminal" />
+</div>
 
 <div align="center">
   <img src="./dist/neon-bar.svg" width="100%" alt="Animated Neon Bar" />
