@@ -11,14 +11,99 @@ jobs:
     name: generate-github-profile-3d-contrib
     steps:
       - uses: actions/checkout@v4
+
       - uses: yoshi389111/github-profile-3d-contrib@0.7.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+
+      - name: Enhance SVG Animation
+        run: |
+          python3 - << 'EOF'
+          import re
+
+          path = "profile-3d-contrib/profile-night-rainbow.svg"
+          with open(path, "r", encoding="utf-8") as f:
+              svg = f.read()
+
+          style_block = """
+          <style>
+            svg {
+              border-radius: 14px;
+              background: #080915;
+            }
+            svg > g {
+              opacity: 0;
+              animation: hudReveal 1.1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            }
+            svg > g:nth-of-type(1) { animation-delay: 0.05s; }
+            svg > g:nth-of-type(2) { animation-delay: 0.22s; }
+            svg > g:nth-of-type(3) { animation-delay: 0.40s; }
+            svg > g:nth-of-type(4) { animation-delay: 0.58s; }
+            svg > g:nth-of-type(5) { animation-delay: 0.76s; }
+            svg > g:nth-of-type(6) { animation-delay: 0.92s; }
+
+            @keyframes hudReveal {
+              0% {
+                opacity: 0;
+                transform: translateY(18px);
+              }
+              100% {
+                opacity: 1;
+                transform: translateY(0);
+              }
+            }
+
+            .cyber-scanline {
+              animation: scanSweep 4.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+            }
+
+            @keyframes scanSweep {
+              0%   { transform: translateY(-80px); opacity: 0; }
+              15%  { opacity: 0.4; }
+              85%  { opacity: 0.4; }
+              100% { transform: translateY(880px); opacity: 0; }
+            }
+
+            .cyber-border {
+              animation: borderPulse 3s ease-in-out infinite alternate;
+            }
+
+            @keyframes borderPulse {
+              0%   { stroke-opacity: 0.45; }
+              100% { stroke-opacity: 1; }
+            }
+          </style>
+          """
+
+          overlay_block = """
+          <defs>
+            <linearGradient id="cyberFrameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00f2fe"/>
+              <stop offset="50%" stop-color="#a855f7"/>
+              <stop offset="100%" stop-color="#ff007f"/>
+            </linearGradient>
+            <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#00f2fe" stop-opacity="0"/>
+              <stop offset="50%" stop-color="#00f2fe" stop-opacity="0.45"/>
+              <stop offset="100%" stop-color="#00f2fe" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect class="cyber-scanline" x="0" y="0" width="100%" height="60" fill="url(#scanGrad)" pointer-events="none"/>
+          <rect class="cyber-border" x="0.2%" y="0.3%" width="99.6%" height="99.4%" rx="12" fill="none" stroke="url(#cyberFrameGrad)" stroke-width="3"/>
+          """
+
+          svg = re.sub(r'(<svg[^>]*>)', r'\1' + style_block, svg, count=1)
+          svg = svg.replace('</svg>', overlay_block + '</svg>')
+
+          with open(path, "w", encoding="utf-8") as f:
+              f.write(svg)
+          EOF
+
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add -A .
-          git commit -m "Update 3D contrib graph" || exit 0
+          git commit -m "Update 3D contrib graph with smooth animation" || exit 0
           git push
