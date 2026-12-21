@@ -15,15 +15,14 @@
   svg > g:nth-of-type(5) { animation-delay: 0.76s; }
   svg > g:nth-of-type(6) { animation-delay: 0.92s; }
 
-  @keyframes hudReveal {
-    0% {
-      opacity: 0;
-      transform: translateY(18px);
-    }
-    100% {
-      opacity: 1;
-      transform: translateY(0);
-    }
+@keyframes hudReveal {
+  0% {
+    opacity: 0;
+    filter: brightness(1.8);
+  }
+  100% {
+    opacity: 1;
+    filter: brightness(1);
   }
 
   .cyber-scanline {
