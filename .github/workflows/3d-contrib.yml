@@ -34,23 +34,23 @@ jobs:
             }
             svg > g {
               opacity: 0;
-              animation: hudReveal 1.1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+              animation: holoFadeIn 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
             }
             svg > g:nth-of-type(1) { animation-delay: 0.05s; }
-            svg > g:nth-of-type(2) { animation-delay: 0.22s; }
-            svg > g:nth-of-type(3) { animation-delay: 0.40s; }
-            svg > g:nth-of-type(4) { animation-delay: 0.58s; }
-            svg > g:nth-of-type(5) { animation-delay: 0.76s; }
-            svg > g:nth-of-type(6) { animation-delay: 0.92s; }
+            svg > g:nth-of-type(2) { animation-delay: 0.20s; }
+            svg > g:nth-of-type(3) { animation-delay: 0.35s; }
+            svg > g:nth-of-type(4) { animation-delay: 0.50s; }
+            svg > g:nth-of-type(5) { animation-delay: 0.65s; }
+            svg > g:nth-of-type(6) { animation-delay: 0.80s; }
 
-            @keyframes hudReveal {
+            @keyframes holoFadeIn {
               0% {
                 opacity: 0;
-                transform: translateY(18px);
+                filter: brightness(1.8);
               }
               100% {
                 opacity: 1;
-                transform: translateY(0);
+                filter: brightness(1);
               }
             }
 
@@ -105,5 +105,5 @@ jobs:
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add -A .
-          git commit -m "Update 3D contrib graph with smooth animation" || exit 0
+          git commit -m "Fix 3D contrib graph positions and smooth animation" || exit 0
           git push
